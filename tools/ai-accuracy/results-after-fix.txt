@@ -1,0 +1,19 @@
+=== After fix (looser safety + not-a-purchase rule + backstop), Mac, 20 s limit, nothing else running ===
+As the app uses it (AI, keywords if the AI errors): 35/40 correct (88%), 5/8 situations read the same way for all 5 wordings, 4.23 s average
+  ✗ "picking up a new pair of trainers at Foot Locker" expected Everything else, got Transit
+  ✗ "about to pay for a jacket at Nordstrom" expected Everything else, got not a purchase
+  ✗ "what should I tap for new kicks?" expected Everything else, got not a purchase
+  ✗ "stocking up the fridge for the week" expected Groceries, got not a purchase
+  ✗ "how do I add a card?" expected not a purchase, got Everything else
+Apple Intelligence alone (20 s limit): 32/40 correct (80%), 5/8 situations read the same way for all 5 wordings, 6.70 s average
+  ✗ "which card for sneakers at the mall?" expected Everything else, got timed out
+  ✗ "picking up a new pair of trainers at Foot Locker" expected Everything else, got timed out
+  ✗ "about to pay for a jacket at Nordstrom" expected Everything else, got timed out
+  ✗ "I'm at the supermarket, what card?" expected Groceries, got timed out
+  ✗ "doing my weekly grocery run" expected Groceries, got timed out
+  ✗ "buying milk and eggs at Safeway" expected Groceries, got timed out
+  ✗ "which card for food shopping at Trader Joe's" expected Groceries, got timed out
+  ✗ "how do I add a card?" expected not a purchase, got Everything else
+  4 answers took longer than the app's 8 s limit (the app used keyword rules for those)
+Keyword rules (on device): 29/40 correct (73%), 1/8 situations read the same way for all 5 wordings, 0.00 s average
+

@@ -1,0 +1,9 @@
+*.xcodeproj/xcuserdata/
+DerivedData/
+pipeline/proposals/
+__pycache__/
+.env
+
+.netlify/
+.DS_Store
+**/xcuserdata/

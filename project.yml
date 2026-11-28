@@ -1,0 +1,88 @@
+name: CardSense
+options:
+  bundleIdPrefix: com.hanshul.cardsense
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: LQ5VJFY8J2
+targets:
+  CardSense:
+    type: application
+    platform: iOS
+    sources:
+      - CardSense
+      - Shared
+    # Time-sensitive alerts need a paid developer account. With a free Personal Team, alerts still arrive
+    # normally but don't break through Focus. To turn them back on with a paid account, add:
+    #   entitlements:
+    #     path: CardSense/CardSense.entitlements
+    #     properties:
+    #       com.apple.developer.usernotifications.time-sensitive: true
+    info:
+      path: CardSense/Info.plist
+      properties:
+        CFBundleDisplayName: CardSense
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSSupportsLiveActivities: true
+        NSLocationWhenInUseUsageDescription: CardSense finds nearby stores so it can tell you which of your cards earns the most there.
+        NSLocationAlwaysAndWhenInUseUsageDescription: With Always access, CardSense can alert you with the best card when you arrive at a store, even when the app is closed. Your location never leaves your phone.
+        NSCameraUsageDescription: CardSense reads the card name printed on your card. Card numbers are discarded on your phone and never stored.
+        LSApplicationQueriesSchemes: [shoebox]
+        UIBackgroundModes: [location, fetch]
+        BGTaskSchedulerPermittedIdentifiers: [com.hanshul.cardsense.refresh]
+        # Hosted benefits.json the app refreshes from in the background. Empty = built-in database only.
+        BenefitsFeedURL: ""
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        CFBundleURLTypes:
+          - CFBundleURLName: com.hanshul.cardsense
+            CFBundleURLSchemes: [cardsense]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hanshul.cardsense
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # Apple's on-device model for the Ask tab; weak so the app still runs where it isn't available.
+        OTHER_LDFLAGS: ["-weak_framework", "FoundationModels"]
+    dependencies:
+      - target: CardSenseWidget
+  CardSenseWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - CardSenseWidget
+      - Shared
+    info:
+      path: CardSenseWidget/Info.plist
+      properties:
+        CFBundleDisplayName: CardSense Live Activity
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hanshul.cardsense.widget
+  CardSenseTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - CardSenseTests
+    dependencies:
+      - target: CardSense
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hanshul.cardsense.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  CardSense:
+    build:
+      targets:
+        CardSense: all
+    test:
+      targets:
+        - CardSenseTests

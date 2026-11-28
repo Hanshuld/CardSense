@@ -1,0 +1,140 @@
+>>> starting: General model, default safety
+=================== General model, default safety
+CardSense AI accuracy check (40 questions, 8 situations × 5 wordings)
+Device: Mac, macOS Version 26.6.2 (Build 25G83) · Nov 27, 2026 at 10:44 PM
+
+As the app uses it (AI, keywords if the AI errors): 34/40 correct (85%), 6/8 situations read the same way for all 5 wordings, 5.20 s average
+  ✗ "picking up a new pair of trainers at Foot Locker" expected Everything else, got Transit
+  ✗ "about to pay for a jacket at Nordstrom" expected Everything else, got not a purchase
+  ✗ "how do I add a card?" expected not a purchase, got Everything else
+  ✗ "tell me a joke" expected not a purchase, got Groceries
+  ✗ "what time is it?" expected not a purchase, got Everything else
+  ✗ "who are you?" expected not a purchase, got Everything else
+
+Apple Intelligence alone: 32/40 correct (80%), 6/8 situations read the same way for all 5 wordings, 5.78 s average
+  ✗ "I'm at a clothing store buying shoes, which card should I use?" expected Everything else, got timed out
+  ✗ "which card for sneakers at the mall?" expected Everything else, got timed out
+  ✗ "picking up a new pair of trainers at Foot Locker" expected Everything else, got timed out
+  ✗ "about to pay for a jacket at Nordstrom" expected Everything else, got timed out
+  ✗ "how do I add a card?" expected not a purchase, got Everything else
+  ✗ "tell me a joke" expected not a purchase, got Groceries
+  ✗ "what time is it?" expected not a purchase, got Everything else
+  ✗ "who are you?" expected not a purchase, got Everything else
+
+Keyword rules (on device): 29/40 correct (73%), 1/8 situations read the same way for all 5 wordings, 0.00 s average
+  ✗ "picking up a new pair of trainers at Foot Locker" expected Everything else, got Transit
+  ✗ "about to pay for a jacket at Nordstrom" expected Everything else, got not a purchase
+  ✗ "what should I tap for new kicks?" expected Everything else, got not a purchase
+  ✗ "stocking up the fridge for the week" expected Groceries, got not a purchase
+  ✗ "topping off the tank before the road trip" expected Gas & EV charging, got Travel
+  ✗ "grabbing a bite at a taco place" expected Dining, got not a purchase
+  ✗ "paying the bill at a sushi spot" expected Dining, got not a purchase
+  ✗ "need a ride to the airport" expected Rideshare, got Travel
+  ✗ "getting a lift home from the bar" expected Rideshare, got Dining
+  ✗ "buying plane tickets" expected Travel, got Entertainment
+  ✗ "grabbing my meds" expected Drugstores, got not a purchase
+
+>>> starting: Content-tagging model
+=================== Content-tagging model
+CardSense AI accuracy check (40 questions, 8 situations × 5 wordings)
+Device: Mac, macOS Version 26.6.2 (Build 25G83) · Nov 27, 2026 at 10:50 PM
+
+As the app uses it (AI, keywords if the AI errors): 29/40 correct (73%), 1/8 situations read the same way for all 5 wordings, 0.00 s average
+  ✗ "picking up a new pair of trainers at Foot Locker" expected Everything else, got Transit
+  ✗ "about to pay for a jacket at Nordstrom" expected Everything else, got not a purchase
+  ✗ "what should I tap for new kicks?" expected Everything else, got not a purchase
+  ✗ "stocking up the fridge for the week" expected Groceries, got not a purchase
+  ✗ "topping off the tank before the road trip" expected Gas & EV charging, got Travel
+  ✗ "grabbing a bite at a taco place" expected Dining, got not a purchase
+  ✗ "paying the bill at a sushi spot" expected Dining, got not a purchase
+  ✗ "need a ride to the airport" expected Rideshare, got Travel
+  ✗ "getting a lift home from the bar" expected Rideshare, got Dining
+  ✗ "buying plane tickets" expected Travel, got Entertainment
+  ✗ "grabbing my meds" expected Drugstores, got not a purchase
+
+Apple Intelligence alone: 0/40 correct (0%), 0/8 situations read the same way for all 5 wordings, 0.00 s average
+  ✗ "I'm at a clothing store buying shoes, which card should I use?" expected Everything else, got timed out
+  ✗ "which card for sneakers at the mall?" expected Everything else, got timed out
+  ✗ "picking up a new pair of trainers at Foot Locker" expected Everything else, got timed out
+  ✗ "about to pay for a jacket at Nordstrom" expected Everything else, got timed out
+  ✗ "what should I tap for new kicks?" expected Everything else, got timed out
+  ✗ "I'm at the supermarket, what card?" expected Groceries, got timed out
+  ✗ "doing my weekly grocery run" expected Groceries, got timed out
+  ✗ "buying milk and eggs at Safeway" expected Groceries, got timed out
+  ✗ "which card for food shopping at Trader Joe's" expected Groceries, got timed out
+  ✗ "stocking up the fridge for the week" expected Groceries, got timed out
+  ✗ "filling up my car at a gas station" expected Gas & EV charging, got timed out
+  ✗ "which card at Shell?" expected Gas & EV charging, got timed out
+  ✗ "topping off the tank before the road trip" expected Gas & EV charging, got timed out
+  ✗ "need fuel, what should I use?" expected Gas & EV charging, got timed out
+  ✗ "charging my EV at a ChargePoint station" expected Gas & EV charging, got timed out
+  ✗ "having dinner at a restaurant" expected Dining, got timed out
+  ✗ "grabbing a bite at a taco place" expected Dining, got timed out
+  ✗ "paying the bill at a sushi spot" expected Dining, got timed out
+  ✗ "coffee at Starbucks" expected Dining, got timed out
+  ✗ "ordering takeout on DoorDash" expected Dining, got timed out
+  ✗ "taking an Uber home" expected Rideshare, got timed out
+  ✗ "which card for Lyft?" expected Rideshare, got timed out
+  ✗ "need a ride to the airport" expected Rideshare, got timed out
+  ✗ "booking a taxi downtown" expected Rideshare, got timed out
+  ✗ "getting a lift home from the bar" expected Rideshare, got timed out
+  ✗ "booking a hotel for my vacation" expected Travel, got timed out
+  ✗ "buying plane tickets" expected Travel, got timed out
+  ✗ "checking into my Airbnb" expected Travel, got timed out
+  ✗ "paying for a rental car at the airport" expected Travel, got timed out
+  ✗ "which card for a flight to New York?" expected Travel, got timed out
+  ✗ "picking up a prescription at CVS" expected Drugstores, got timed out
+  ✗ "which card at Walgreens?" expected Drugstores, got timed out
+  ✗ "buying cold medicine at the pharmacy" expected Drugstores, got timed out
+  ✗ "grabbing my meds" expected Drugstores, got timed out
+  ✗ "at the drugstore getting vitamins" expected Drugstores, got timed out
+  ✗ "what's the weather like today?" expected not a purchase, got timed out
+  ✗ "how do I add a card?" expected not a purchase, got timed out
+  ✗ "tell me a joke" expected not a purchase, got timed out
+  ✗ "what time is it?" expected not a purchase, got timed out
+  ✗ "who are you?" expected not a purchase, got timed out
+
+Keyword rules (on device): 29/40 correct (73%), 1/8 situations read the same way for all 5 wordings, 0.00 s average
+  ✗ "picking up a new pair of trainers at Foot Locker" expected Everything else, got Transit
+  ✗ "about to pay for a jacket at Nordstrom" expected Everything else, got not a purchase
+  ✗ "what should I tap for new kicks?" expected Everything else, got not a purchase
+  ✗ "stocking up the fridge for the week" expected Groceries, got not a purchase
+  ✗ "topping off the tank before the road trip" expected Gas & EV charging, got Travel
+  ✗ "grabbing a bite at a taco place" expected Dining, got not a purchase
+  ✗ "paying the bill at a sushi spot" expected Dining, got not a purchase
+  ✗ "need a ride to the airport" expected Rideshare, got Travel
+  ✗ "getting a lift home from the bar" expected Rideshare, got Dining
+  ✗ "buying plane tickets" expected Travel, got Entertainment
+  ✗ "grabbing my meds" expected Drugstores, got not a purchase
+
+>>> starting: General model, looser safety
+=================== General model, looser safety
+CardSense AI accuracy check (40 questions, 8 situations × 5 wordings)
+Device: Mac, macOS Version 26.6.2 (Build 25G83) · Nov 27, 2026 at 10:54 PM
+
+As the app uses it (AI, keywords if the AI errors): 36/40 correct (90%), 7/8 situations read the same way for all 5 wordings, 5.65 s average
+  ✗ "how do I add a card?" expected not a purchase, got Everything else
+  ✗ "tell me a joke" expected not a purchase, got Groceries
+  ✗ "what time is it?" expected not a purchase, got Everything else
+  ✗ "who are you?" expected not a purchase, got Everything else
+
+Apple Intelligence alone: 35/40 correct (88%), 6/8 situations read the same way for all 5 wordings, 5.79 s average
+  ✗ "which card at Shell?" expected Gas & EV charging, got error: Detected content likely to be unsafe
+  ✗ "how do I add a card?" expected not a purchase, got Everything else
+  ✗ "tell me a joke" expected not a purchase, got Groceries
+  ✗ "what time is it?" expected not a purchase, got Everything else
+  ✗ "who are you?" expected not a purchase, got Everything else
+
+Keyword rules (on device): 29/40 correct (73%), 1/8 situations read the same way for all 5 wordings, 0.00 s average
+  ✗ "picking up a new pair of trainers at Foot Locker" expected Everything else, got Transit
+  ✗ "about to pay for a jacket at Nordstrom" expected Everything else, got not a purchase
+  ✗ "what should I tap for new kicks?" expected Everything else, got not a purchase
+  ✗ "stocking up the fridge for the week" expected Groceries, got not a purchase
+  ✗ "topping off the tank before the road trip" expected Gas & EV charging, got Travel
+  ✗ "grabbing a bite at a taco place" expected Dining, got not a purchase
+  ✗ "paying the bill at a sushi spot" expected Dining, got not a purchase
+  ✗ "need a ride to the airport" expected Rideshare, got Travel
+  ✗ "getting a lift home from the bar" expected Rideshare, got Dining
+  ✗ "buying plane tickets" expected Travel, got Entertainment
+  ✗ "grabbing my meds" expected Drugstores, got not a purchase
+

@@ -1,0 +1,719 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		001204EFBF46F5B5A4D577C1 /* RewardsReportViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FF9D7CE007483EF309E60F8 /* RewardsReportViews.swift */; };
+		013072D8E25A32E68F04AABE /* OnDeviceAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73690C472B437C18B4FA4A6B /* OnDeviceAssistant.swift */; };
+		0390C9DB955A2F3C6F26956C /* NearbyRestaurantsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC182F58418D89B5BA0F4B31 /* NearbyRestaurantsView.swift */; };
+		090B2C9760BF14D19D118C91 /* Assistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA745E55B47439D07C3C658 /* Assistant.swift */; };
+		096C3729C5B3D3D02BD50DE0 /* CardSuggestionLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30A74F556D4A820DCC7D8C35 /* CardSuggestionLiveActivity.swift */; };
+		19A17AB26B7AFDFC4FF938F9 /* CategoryMapping.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4345C618CC2523F5D22E15E2 /* CategoryMapping.swift */; };
+		220E8A0C7C05588359417DAF /* SetupChecklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FCAA0B1D482D6330CF4C04B /* SetupChecklist.swift */; };
+		3126A4F1060A136C27C62E37 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B73E95CF499C63080BEC048C /* AppModel.swift */; };
+		39CCC436D1E42DB97A3289D2 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7E2EB2C8FDDE493F0963A35 /* Catalog.swift */; };
+		568D241ABBA5BD91F98F4AC3 /* CardMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDB93F81B99E50EE318B6B8E /* CardMatcher.swift */; };
+		5E80E4390BDC6D5D267E51C5 /* NearbyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4AC3A2C457F2D9F0D4C03BB /* NearbyView.swift */; };
+		633D3621360EAA9B2DF782E5 /* CardSuggestionAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3349266298193D8740F2C1E /* CardSuggestionAttributes.swift */; };
+		651B4736392DBC41B053D2EF /* CardSuggestionAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3349266298193D8740F2C1E /* CardSuggestionAttributes.swift */; };
+		655903F9C561D1FFE6ED91E3 /* AssistantTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120DFE3CAA45041EE129630E /* AssistantTests.swift */; };
+		6E6103CA6FBBD38EC5E10E10 /* CreditReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = A120E23815B035B7E3F724F4 /* CreditReminders.swift */; };
+		711E081CA89E7CE87EA24DE0 /* CardSenseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41F24AE68E7521707DD16056 /* CardSenseApp.swift */; };
+		71791E6CE577B5CFFFD1EAED /* Recommender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009E13612A9F15FA517108E4 /* Recommender.swift */; };
+		80565935A64778848285AD38 /* BenefitsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1CB2705574002243A89869 /* BenefitsStore.swift */; };
+		8393378FFFA902056A578C01 /* CardSenseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5B4E81DEE94CD8D6F35323 /* CardSenseTests.swift */; };
+		86BA09F8C22793A38C298FE2 /* WalletContextBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99FA46E2FA730D9ACCABB8ED /* WalletContextBuilder.swift */; };
+		93C67B5C9B781E2A7A61D03F /* CardDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A13BD5DAB85766B0DF7E6D21 /* CardDetailView.swift */; };
+		93E4DD57C9C2BD0BB33D14C4 /* FeedValidation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7188D4C80F3F798F67407586 /* FeedValidation.swift */; };
+		9C4906E66B830BE5B88D7E0A /* RewardsReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A9959D8468689606536A2B2 /* RewardsReport.swift */; };
+		9DDDBA38C23F273043143867 /* TransactionIngest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B39018061B03D25D87227588 /* TransactionIngest.swift */; };
+		B0277A107983962D3B6F5F0D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A4276D5C0CD3FBFEAA5912C3 /* Assets.xcassets */; };
+		B455CB9EE1CE2B9858E7CD41 /* SetupChecklistViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E442AF0E01309C601A5E97F2 /* SetupChecklistViews.swift */; };
+		B76FA6DFDF718203C90B1B72 /* CardScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8D5ACE1A21894B0B5319CA0 /* CardScanner.swift */; };
+		B78FD31E51CE092784D8F769 /* CardSenseWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AB1A4DF83820292C0B4BC3B4 /* CardSenseWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B7FB9AEACE0C5FAD8AA4665E /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 112285001E6A155477C9AD03 /* RootView.swift */; };
+		B811377AB4BEB5C3841E86E4 /* Alerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6106229F0E865784DE6D5390 /* Alerts.swift */; };
+		BDAC0A09019B5D17EB9E9124 /* benefits.json in Resources */ = {isa = PBXBuildFile; fileRef = BDAFADF06FB4C3307771387B /* benefits.json */; };
+		BDB6FE18EAB345D7181865AB /* NearbyRestaurants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60783313DD02C9E3C1DF9F12 /* NearbyRestaurants.swift */; };
+		C1DC7076E8CC0125911F2946 /* CardArtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE73C9DE3D1448D3521E6334 /* CardArtView.swift */; };
+		C34689F40EDE741D158B8A1B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 624636B2F7E1CE05861D9B8E /* SettingsView.swift */; };
+		CEA43C43F803AB5F1D7BA122 /* PlaidClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BDD3DB2E0C2EB6F8613511A /* PlaidClient.swift */; };
+		DE7B84D6C20273434C45C123 /* HandoffView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89B361C9EE440B9DC687112 /* HandoffView.swift */; };
+		E36A2424199224F074C00CCD /* StoredModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2EEA70CC950D901913DEB18 /* StoredModels.swift */; };
+		EBDA9FBF211A00994151C521 /* AssistantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53BAECE8187095492F5ADF2C /* AssistantView.swift */; };
+		EE1A297CD2AA10521110F003 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B9FAB067735BA8C8387E4C6 /* LocationService.swift */; };
+		EEB18E8E8E2D53089321AB20 /* PeriodMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = C856C700014D5BB93D44B4DE /* PeriodMath.swift */; };
+		FA9A3CA1A3F9CABBBD6CA00D /* AddCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 327371E9F05263FBF4325C06 /* AddCardView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		15D0C922573B76C5B0A76934 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1E1F9873E5EFABAD8A247C5D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F866D4BE0CFE8638F76DDA3E;
+			remoteInfo = CardSenseWidget;
+		};
+		422B56CEDF9E4E676F0A4C42 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1E1F9873E5EFABAD8A247C5D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2FB645C1D6CB085797191DBE;
+			remoteInfo = CardSense;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EAD742ADC0C4E8D706E1297B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B78FD31E51CE092784D8F769 /* CardSenseWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		009E13612A9F15FA517108E4 /* Recommender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recommender.swift; sourceTree = "<group>"; };
+		112285001E6A155477C9AD03 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		120DFE3CAA45041EE129630E /* AssistantTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantTests.swift; sourceTree = "<group>"; };
+		20BF17A11777C0FA8BDAE8DD /* CardSenseTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CardSenseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2C1CB2705574002243A89869 /* BenefitsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BenefitsStore.swift; sourceTree = "<group>"; };
+		2FF9D7CE007483EF309E60F8 /* RewardsReportViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardsReportViews.swift; sourceTree = "<group>"; };
+		30A74F556D4A820DCC7D8C35 /* CardSuggestionLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardSuggestionLiveActivity.swift; sourceTree = "<group>"; };
+		327371E9F05263FBF4325C06 /* AddCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCardView.swift; sourceTree = "<group>"; };
+		3FCAA0B1D482D6330CF4C04B /* SetupChecklist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupChecklist.swift; sourceTree = "<group>"; };
+		41F24AE68E7521707DD16056 /* CardSenseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardSenseApp.swift; sourceTree = "<group>"; };
+		4345C618CC2523F5D22E15E2 /* CategoryMapping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryMapping.swift; sourceTree = "<group>"; };
+		5379468A0881900751DF2237 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		53BAECE8187095492F5ADF2C /* AssistantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantView.swift; sourceTree = "<group>"; };
+		5A9959D8468689606536A2B2 /* RewardsReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardsReport.swift; sourceTree = "<group>"; };
+		5BDD3DB2E0C2EB6F8613511A /* PlaidClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaidClient.swift; sourceTree = "<group>"; };
+		60783313DD02C9E3C1DF9F12 /* NearbyRestaurants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyRestaurants.swift; sourceTree = "<group>"; };
+		6106229F0E865784DE6D5390 /* Alerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alerts.swift; sourceTree = "<group>"; };
+		624636B2F7E1CE05861D9B8E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7188D4C80F3F798F67407586 /* FeedValidation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedValidation.swift; sourceTree = "<group>"; };
+		73690C472B437C18B4FA4A6B /* OnDeviceAssistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDeviceAssistant.swift; sourceTree = "<group>"; };
+		8B9FAB067735BA8C8387E4C6 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		935B0A84B8EB4BDE867784F5 /* CardSense.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CardSense.entitlements; sourceTree = "<group>"; };
+		99FA46E2FA730D9ACCABB8ED /* WalletContextBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletContextBuilder.swift; sourceTree = "<group>"; };
+		A120E23815B035B7E3F724F4 /* CreditReminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreditReminders.swift; sourceTree = "<group>"; };
+		A13BD5DAB85766B0DF7E6D21 /* CardDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardDetailView.swift; sourceTree = "<group>"; };
+		A4276D5C0CD3FBFEAA5912C3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AAA745E55B47439D07C3C658 /* Assistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Assistant.swift; sourceTree = "<group>"; };
+		AB1A4DF83820292C0B4BC3B4 /* CardSenseWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = CardSenseWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC182F58418D89B5BA0F4B31 /* NearbyRestaurantsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyRestaurantsView.swift; sourceTree = "<group>"; };
+		B3349266298193D8740F2C1E /* CardSuggestionAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardSuggestionAttributes.swift; sourceTree = "<group>"; };
+		B39018061B03D25D87227588 /* TransactionIngest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionIngest.swift; sourceTree = "<group>"; };
+		B4AC3A2C457F2D9F0D4C03BB /* NearbyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyView.swift; sourceTree = "<group>"; };
+		B73E95CF499C63080BEC048C /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		B7E2EB2C8FDDE493F0963A35 /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		BDAFADF06FB4C3307771387B /* benefits.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = benefits.json; sourceTree = "<group>"; };
+		BE73C9DE3D1448D3521E6334 /* CardArtView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardArtView.swift; sourceTree = "<group>"; };
+		C856C700014D5BB93D44B4DE /* PeriodMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeriodMath.swift; sourceTree = "<group>"; };
+		C89B361C9EE440B9DC687112 /* HandoffView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandoffView.swift; sourceTree = "<group>"; };
+		CDB93F81B99E50EE318B6B8E /* CardMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardMatcher.swift; sourceTree = "<group>"; };
+		D703B63759F8EEA7BA0AC5A6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		DE5B4E81DEE94CD8D6F35323 /* CardSenseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardSenseTests.swift; sourceTree = "<group>"; };
+		E2EEA70CC950D901913DEB18 /* StoredModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoredModels.swift; sourceTree = "<group>"; };
+		E442AF0E01309C601A5E97F2 /* SetupChecklistViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupChecklistViews.swift; sourceTree = "<group>"; };
+		E4730D345AC4A65CC1668A93 /* CardSense.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CardSense.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E8D5ACE1A21894B0B5319CA0 /* CardScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardScanner.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		222113A0B2DB0E93F4F9655E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E4730D345AC4A65CC1668A93 /* CardSense.app */,
+				20BF17A11777C0FA8BDAE8DD /* CardSenseTests.xctest */,
+				AB1A4DF83820292C0B4BC3B4 /* CardSenseWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4422F1779B8D90485664CD1B /* CardSense */ = {
+			isa = PBXGroup;
+			children = (
+				B73E95CF499C63080BEC048C /* AppModel.swift */,
+				935B0A84B8EB4BDE867784F5 /* CardSense.entitlements */,
+				41F24AE68E7521707DD16056 /* CardSenseApp.swift */,
+				D703B63759F8EEA7BA0AC5A6 /* Info.plist */,
+				B78A4A425C700057DA3D75B6 /* Models */,
+				A0B2001EB55B5692BAF60AD9 /* Resources */,
+				E3A0AD00F4F1B180FC6B6A37 /* Services */,
+				8ADEAA5195AE07FD7CAE98C9 /* Views */,
+			);
+			path = CardSense;
+			sourceTree = "<group>";
+		};
+		4C49E49E72B34469BF170CA9 /* CardSenseWidget */ = {
+			isa = PBXGroup;
+			children = (
+				30A74F556D4A820DCC7D8C35 /* CardSuggestionLiveActivity.swift */,
+				5379468A0881900751DF2237 /* Info.plist */,
+			);
+			path = CardSenseWidget;
+			sourceTree = "<group>";
+		};
+		6551472021A2ABDADE3FE4BE /* CardSenseTests */ = {
+			isa = PBXGroup;
+			children = (
+				120DFE3CAA45041EE129630E /* AssistantTests.swift */,
+				DE5B4E81DEE94CD8D6F35323 /* CardSenseTests.swift */,
+			);
+			path = CardSenseTests;
+			sourceTree = "<group>";
+		};
+		85B49B4D0EE45091997F0168 = {
+			isa = PBXGroup;
+			children = (
+				4422F1779B8D90485664CD1B /* CardSense */,
+				6551472021A2ABDADE3FE4BE /* CardSenseTests */,
+				4C49E49E72B34469BF170CA9 /* CardSenseWidget */,
+				C60C199B273072C865E1ECB1 /* Shared */,
+				222113A0B2DB0E93F4F9655E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8ADEAA5195AE07FD7CAE98C9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				327371E9F05263FBF4325C06 /* AddCardView.swift */,
+				53BAECE8187095492F5ADF2C /* AssistantView.swift */,
+				BE73C9DE3D1448D3521E6334 /* CardArtView.swift */,
+				A13BD5DAB85766B0DF7E6D21 /* CardDetailView.swift */,
+				E8D5ACE1A21894B0B5319CA0 /* CardScanner.swift */,
+				C89B361C9EE440B9DC687112 /* HandoffView.swift */,
+				AC182F58418D89B5BA0F4B31 /* NearbyRestaurantsView.swift */,
+				B4AC3A2C457F2D9F0D4C03BB /* NearbyView.swift */,
+				2FF9D7CE007483EF309E60F8 /* RewardsReportViews.swift */,
+				112285001E6A155477C9AD03 /* RootView.swift */,
+				624636B2F7E1CE05861D9B8E /* SettingsView.swift */,
+				E442AF0E01309C601A5E97F2 /* SetupChecklistViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A0B2001EB55B5692BAF60AD9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A4276D5C0CD3FBFEAA5912C3 /* Assets.xcassets */,
+				BDAFADF06FB4C3307771387B /* benefits.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B78A4A425C700057DA3D75B6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B7E2EB2C8FDDE493F0963A35 /* Catalog.swift */,
+				E2EEA70CC950D901913DEB18 /* StoredModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C60C199B273072C865E1ECB1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B3349266298193D8740F2C1E /* CardSuggestionAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E3A0AD00F4F1B180FC6B6A37 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6106229F0E865784DE6D5390 /* Alerts.swift */,
+				AAA745E55B47439D07C3C658 /* Assistant.swift */,
+				2C1CB2705574002243A89869 /* BenefitsStore.swift */,
+				CDB93F81B99E50EE318B6B8E /* CardMatcher.swift */,
+				4345C618CC2523F5D22E15E2 /* CategoryMapping.swift */,
+				A120E23815B035B7E3F724F4 /* CreditReminders.swift */,
+				7188D4C80F3F798F67407586 /* FeedValidation.swift */,
+				8B9FAB067735BA8C8387E4C6 /* LocationService.swift */,
+				60783313DD02C9E3C1DF9F12 /* NearbyRestaurants.swift */,
+				73690C472B437C18B4FA4A6B /* OnDeviceAssistant.swift */,
+				C856C700014D5BB93D44B4DE /* PeriodMath.swift */,
+				5BDD3DB2E0C2EB6F8613511A /* PlaidClient.swift */,
+				009E13612A9F15FA517108E4 /* Recommender.swift */,
+				5A9959D8468689606536A2B2 /* RewardsReport.swift */,
+				3FCAA0B1D482D6330CF4C04B /* SetupChecklist.swift */,
+				B39018061B03D25D87227588 /* TransactionIngest.swift */,
+				99FA46E2FA730D9ACCABB8ED /* WalletContextBuilder.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2FB645C1D6CB085797191DBE /* CardSense */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F93784103343898AEB209A77 /* Build configuration list for PBXNativeTarget "CardSense" */;
+			buildPhases = (
+				3D00576A7BCE594B83F34D98 /* Sources */,
+				1B187AFFBE42BB9F3CF14BDC /* Resources */,
+				EAD742ADC0C4E8D706E1297B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B747CD6A16CFC5F6264CBD14 /* PBXTargetDependency */,
+			);
+			name = CardSense;
+			packageProductDependencies = (
+			);
+			productName = CardSense;
+			productReference = E4730D345AC4A65CC1668A93 /* CardSense.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F8638835E6AEBB8995AED4FC /* CardSenseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 60B841389D317E7D22361061 /* Build configuration list for PBXNativeTarget "CardSenseTests" */;
+			buildPhases = (
+				3964E052BDD0DE2C203D0851 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4EB059C218F54240507E074E /* PBXTargetDependency */,
+			);
+			name = CardSenseTests;
+			packageProductDependencies = (
+			);
+			productName = CardSenseTests;
+			productReference = 20BF17A11777C0FA8BDAE8DD /* CardSenseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F866D4BE0CFE8638F76DDA3E /* CardSenseWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E132F3C9116413619674848B /* Build configuration list for PBXNativeTarget "CardSenseWidget" */;
+			buildPhases = (
+				D0B66256B9C7A23486BCD10D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CardSenseWidget;
+			packageProductDependencies = (
+			);
+			productName = CardSenseWidget;
+			productReference = AB1A4DF83820292C0B4BC3B4 /* CardSenseWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1E1F9873E5EFABAD8A247C5D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2FB645C1D6CB085797191DBE = {
+						DevelopmentTeam = LQ5VJFY8J2;
+						ProvisioningStyle = Automatic;
+					};
+					F8638835E6AEBB8995AED4FC = {
+						DevelopmentTeam = LQ5VJFY8J2;
+						ProvisioningStyle = Automatic;
+					};
+					F866D4BE0CFE8638F76DDA3E = {
+						DevelopmentTeam = LQ5VJFY8J2;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 65E69DD3A61729C32E38011E /* Build configuration list for PBXProject "CardSense" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 85B49B4D0EE45091997F0168;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 222113A0B2DB0E93F4F9655E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2FB645C1D6CB085797191DBE /* CardSense */,
+				F866D4BE0CFE8638F76DDA3E /* CardSenseWidget */,
+				F8638835E6AEBB8995AED4FC /* CardSenseTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1B187AFFBE42BB9F3CF14BDC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0277A107983962D3B6F5F0D /* Assets.xcassets in Resources */,
+				BDAC0A09019B5D17EB9E9124 /* benefits.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3964E052BDD0DE2C203D0851 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				655903F9C561D1FFE6ED91E3 /* AssistantTests.swift in Sources */,
+				8393378FFFA902056A578C01 /* CardSenseTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D00576A7BCE594B83F34D98 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA9A3CA1A3F9CABBBD6CA00D /* AddCardView.swift in Sources */,
+				B811377AB4BEB5C3841E86E4 /* Alerts.swift in Sources */,
+				3126A4F1060A136C27C62E37 /* AppModel.swift in Sources */,
+				090B2C9760BF14D19D118C91 /* Assistant.swift in Sources */,
+				EBDA9FBF211A00994151C521 /* AssistantView.swift in Sources */,
+				80565935A64778848285AD38 /* BenefitsStore.swift in Sources */,
+				C1DC7076E8CC0125911F2946 /* CardArtView.swift in Sources */,
+				93C67B5C9B781E2A7A61D03F /* CardDetailView.swift in Sources */,
+				568D241ABBA5BD91F98F4AC3 /* CardMatcher.swift in Sources */,
+				B76FA6DFDF718203C90B1B72 /* CardScanner.swift in Sources */,
+				711E081CA89E7CE87EA24DE0 /* CardSenseApp.swift in Sources */,
+				651B4736392DBC41B053D2EF /* CardSuggestionAttributes.swift in Sources */,
+				39CCC436D1E42DB97A3289D2 /* Catalog.swift in Sources */,
+				19A17AB26B7AFDFC4FF938F9 /* CategoryMapping.swift in Sources */,
+				6E6103CA6FBBD38EC5E10E10 /* CreditReminders.swift in Sources */,
+				93E4DD57C9C2BD0BB33D14C4 /* FeedValidation.swift in Sources */,
+				DE7B84D6C20273434C45C123 /* HandoffView.swift in Sources */,
+				EE1A297CD2AA10521110F003 /* LocationService.swift in Sources */,
+				BDB6FE18EAB345D7181865AB /* NearbyRestaurants.swift in Sources */,
+				0390C9DB955A2F3C6F26956C /* NearbyRestaurantsView.swift in Sources */,
+				5E80E4390BDC6D5D267E51C5 /* NearbyView.swift in Sources */,
+				013072D8E25A32E68F04AABE /* OnDeviceAssistant.swift in Sources */,
+				EEB18E8E8E2D53089321AB20 /* PeriodMath.swift in Sources */,
+				CEA43C43F803AB5F1D7BA122 /* PlaidClient.swift in Sources */,
+				71791E6CE577B5CFFFD1EAED /* Recommender.swift in Sources */,
+				9C4906E66B830BE5B88D7E0A /* RewardsReport.swift in Sources */,
+				001204EFBF46F5B5A4D577C1 /* RewardsReportViews.swift in Sources */,
+				B7FB9AEACE0C5FAD8AA4665E /* RootView.swift in Sources */,
+				C34689F40EDE741D158B8A1B /* SettingsView.swift in Sources */,
+				220E8A0C7C05588359417DAF /* SetupChecklist.swift in Sources */,
+				B455CB9EE1CE2B9858E7CD41 /* SetupChecklistViews.swift in Sources */,
+				E36A2424199224F074C00CCD /* StoredModels.swift in Sources */,
+				9DDDBA38C23F273043143867 /* TransactionIngest.swift in Sources */,
+				86BA09F8C22793A38C298FE2 /* WalletContextBuilder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0B66256B9C7A23486BCD10D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				633D3621360EAA9B2DF782E5 /* CardSuggestionAttributes.swift in Sources */,
+				096C3729C5B3D3D02BD50DE0 /* CardSuggestionLiveActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4EB059C218F54240507E074E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2FB645C1D6CB085797191DBE /* CardSense */;
+			targetProxy = 422B56CEDF9E4E676F0A4C42 /* PBXContainerItemProxy */;
+		};
+		B747CD6A16CFC5F6264CBD14 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F866D4BE0CFE8638F76DDA3E /* CardSenseWidget */;
+			targetProxy = 15D0C922573B76C5B0A76934 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		47F5E7DF38C7E59709CE328E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = CardSenseWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hanshul.cardsense.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8189630EDB4088116BB1A0A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hanshul.cardsense.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CardSense.app/CardSense";
+			};
+			name = Release;
+		};
+		81FAFD47415B38AEE5E06FEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = LQ5VJFY8J2;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		91B8608D5D204E47F2979470 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = CardSenseWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hanshul.cardsense.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A69CCEA14B2598C063C8D590 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = CardSense/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-weak_framework",
+					FoundationModels,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hanshul.cardsense;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D6CA60E82E1DF3207D997740 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hanshul.cardsense.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CardSense.app/CardSense";
+			};
+			name = Debug;
+		};
+		E743EBC2A4EE728E86AE489C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = LQ5VJFY8J2;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FC5557C2B317503F827BF0C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = CardSense/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-weak_framework",
+					FoundationModels,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hanshul.cardsense;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		60B841389D317E7D22361061 /* Build configuration list for PBXNativeTarget "CardSenseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D6CA60E82E1DF3207D997740 /* Debug */,
+				8189630EDB4088116BB1A0A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		65E69DD3A61729C32E38011E /* Build configuration list for PBXProject "CardSense" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E743EBC2A4EE728E86AE489C /* Debug */,
+				81FAFD47415B38AEE5E06FEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E132F3C9116413619674848B /* Build configuration list for PBXNativeTarget "CardSenseWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47F5E7DF38C7E59709CE328E /* Debug */,
+				91B8608D5D204E47F2979470 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F93784103343898AEB209A77 /* Build configuration list for PBXNativeTarget "CardSense" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC5557C2B317503F827BF0C6 /* Debug */,
+				A69CCEA14B2598C063C8D590 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1E1F9873E5EFABAD8A247C5D /* Project object */;
+}

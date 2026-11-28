@@ -1,0 +1,2265 @@
+{
+  "version": "2026-11-27.2",
+  "cards": [
+    {
+      "id": "chase-sapphire-preferred",
+      "issuer": "Chase",
+      "name": "Sapphire Preferred",
+      "network": "Visa",
+      "colorHex": "#1F3B73",
+      "pointValueCents": 1.25,
+      "rewardUnit": "points",
+      "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Chase Sapphire Preferred",
+        "Sapphire Preferred Visa Signature"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 3
+        },
+        {
+          "category": "gas",
+          "multiplier": 3,
+          "note": "Gas stations and EV charging"
+        },
+        {
+          "category": "streaming",
+          "multiplier": 3,
+          "note": "Top streaming services"
+        },
+        {
+          "category": "groceries",
+          "multiplier": 3,
+          "note": "Online grocery only (excludes Target, Walmart and wholesale clubs)"
+        },
+        {
+          "category": "travel",
+          "multiplier": 2,
+          "note": "5x through Chase Travel"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 5,
+          "note": "Lyft rides, through 9/30/2027"
+        }
+      ],
+      "credits": [
+        {
+          "id": "csp-hotel",
+          "description": "hotel credit (book via Chase Travel)",
+          "amount": 100,
+          "resetPeriod": "annual",
+          "merchants": [
+            "Chase Travel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chase-sapphire-reserve",
+      "issuer": "Chase",
+      "name": "Sapphire Reserve",
+      "network": "Visa",
+      "colorHex": "#16181D",
+      "pointValueCents": 1.5,
+      "rewardUnit": "points",
+      "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Chase Sapphire Reserve",
+        "Sapphire Reserve Visa Infinite"
+      ],
+      "earnRates": [
+        {
+          "category": "travel",
+          "multiplier": 4,
+          "note": "Flights and hotels booked directly; 8x through Chase Travel"
+        },
+        {
+          "category": "dining",
+          "multiplier": 3
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 5,
+          "note": "Lyft rides, through 9/30/2027"
+        }
+      ],
+      "credits": [
+        {
+          "id": "csr-travel",
+          "description": "travel credit",
+          "amount": 300,
+          "resetPeriod": "annual",
+          "categories": [
+            "travel"
+          ]
+        },
+        {
+          "id": "csr-stubhub",
+          "description": "StubHub / viagogo credit (activation required)",
+          "amount": 150,
+          "resetPeriod": "semiannual",
+          "merchants": [
+            "StubHub",
+            "viagogo"
+          ],
+          "setup": {
+            "kind": "activate"
+          }
+        },
+        {
+          "id": "csr-lyft",
+          "description": "Lyft credit",
+          "amount": 10,
+          "resetPeriod": "monthly",
+          "merchants": [
+            "Lyft"
+          ],
+          "setup": {
+            "kind": "linkApp",
+            "app": "Lyft",
+            "url": "https://www.lyft.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chase-freedom-flex",
+      "issuer": "Chase",
+      "name": "Freedom Flex",
+      "network": "Mastercard",
+      "colorHex": "#2E6FD8",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Chase Freedom Flex",
+        "Freedom Flex World Elite"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 3
+        },
+        {
+          "category": "drugstore",
+          "multiplier": 3
+        },
+        {
+          "category": "travel",
+          "multiplier": 1,
+          "note": "5% through Chase Travel"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 2,
+          "note": "Lyft rides, through 9/30/2027"
+        }
+      ],
+      "rotating": [
+        {
+          "id": "cff-2026-q4",
+          "categories": [
+            "groceries",
+            "dining"
+          ],
+          "merchants": [
+            "American Red Cross"
+          ],
+          "multiplier": 5,
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "activationRequired": true,
+          "capAmount": 1500,
+          "verified": true,
+          "note": "Grocery stores (excluding Walmart and Target), dining and the American Red Cross"
+        },
+        {
+          "id": "cff-2027-q1",
+          "categories": [
+            "groceries",
+            "streaming"
+          ],
+          "multiplier": 5,
+          "start": "2027-01-01",
+          "end": "2027-03-31",
+          "activationRequired": true,
+          "capAmount": 1500,
+          "verified": true,
+          "note": "Grocery stores (excluding Walmart and Target) and top streaming services. Activation opens Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "id": "chase-freedom-unlimited",
+      "issuer": "Chase",
+      "name": "Freedom Unlimited",
+      "network": "Visa",
+      "colorHex": "#1A73C9",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Chase Freedom Unlimited"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 3
+        },
+        {
+          "category": "drugstore",
+          "multiplier": 3
+        },
+        {
+          "category": "travel",
+          "multiplier": 1.5,
+          "note": "5% through Chase Travel"
+        },
+        {
+          "category": "other",
+          "multiplier": 1.5
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 2,
+          "note": "Lyft rides, through 9/30/2027"
+        }
+      ]
+    },
+    {
+      "id": "chase-ink-business-preferred",
+      "issuer": "Chase",
+      "name": "Ink Business Preferred",
+      "network": "Visa",
+      "colorHex": "#2B2E34",
+      "pointValueCents": 1.25,
+      "rewardUnit": "points",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Ink Business Preferred"
+      ],
+      "earnRates": [
+        {
+          "category": "travel",
+          "multiplier": 3,
+          "note": "First $150,000 a year combined with shipping, ads and phone/internet"
+        },
+        {
+          "category": "phone",
+          "multiplier": 3,
+          "note": "Internet, cable and phone"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 5,
+          "note": "Lyft rides, through 9/30/2027"
+        }
+      ]
+    },
+    {
+      "id": "chase-ink-business-cash",
+      "issuer": "Chase",
+      "name": "Ink Business Cash",
+      "network": "Visa",
+      "colorHex": "#3A3F47",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Ink Business Cash"
+      ],
+      "earnRates": [
+        {
+          "category": "phone",
+          "multiplier": 5,
+          "note": "Internet, cable and phone; first $25,000 a year combined with office supply stores"
+        },
+        {
+          "category": "gas",
+          "multiplier": 2,
+          "note": "First $25,000 a year combined with restaurants"
+        },
+        {
+          "category": "dining",
+          "multiplier": 2
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Staples",
+            "Office Depot",
+            "OfficeMax"
+          ],
+          "multiplier": 5,
+          "note": "Office supply stores"
+        },
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 5,
+          "note": "Lyft rides, through 9/30/2027"
+        }
+      ]
+    },
+    {
+      "id": "chase-ink-business-unlimited",
+      "issuer": "Chase",
+      "name": "Ink Business Unlimited",
+      "network": "Visa",
+      "colorHex": "#4A5260",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Ink Business Unlimited"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 1.5
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 5,
+          "note": "Lyft rides, through 9/30/2027"
+        }
+      ]
+    },
+    {
+      "id": "chase-amazon-prime-visa",
+      "issuer": "Chase",
+      "name": "Prime Visa",
+      "network": "Visa",
+      "colorHex": "#232F3E",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.amazon.com/dp/BT00LN946S",
+      "lastVerified": null,
+      "aliases": [
+        "Prime Visa",
+        "Amazon Prime Rewards Visa",
+        "Amazon Prime Visa"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 2
+        },
+        {
+          "category": "gas",
+          "multiplier": 2
+        },
+        {
+          "category": "transit",
+          "multiplier": 2
+        },
+        {
+          "category": "rideshare",
+          "multiplier": 2
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Amazon",
+            "Whole Foods"
+          ],
+          "multiplier": 5,
+          "note": "With an eligible Prime membership"
+        }
+      ]
+    },
+    {
+      "id": "chase-united-explorer",
+      "issuer": "Chase",
+      "name": "United Explorer",
+      "network": "Visa",
+      "colorHex": "#0B3C8C",
+      "pointValueCents": 1.2,
+      "rewardUnit": "miles",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "United Explorer Card",
+        "MileagePlus Explorer"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 2,
+          "note": "Including eligible delivery services"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "United",
+            "United Airlines"
+          ],
+          "multiplier": 3,
+          "note": "Other United purchases; 9x total on United flights"
+        },
+        {
+          "merchants": [
+            "Marriott",
+            "Hilton",
+            "Hyatt",
+            "IHG",
+            "Holiday Inn",
+            "Westin",
+            "Sheraton"
+          ],
+          "multiplier": 2,
+          "note": "Hotel stays booked with the hotel"
+        }
+      ],
+      "credits": [
+        {
+          "id": "ue-instacart",
+          "description": "Instacart credit",
+          "amount": 120,
+          "resetPeriod": "annual",
+          "merchants": [
+            "Instacart"
+          ],
+          "setup": {
+            "kind": "linkApp",
+            "app": "Instacart",
+            "url": "https://www.instacart.com"
+          }
+        },
+        {
+          "id": "ue-rideshare",
+          "description": "rideshare credit (enrollment required)",
+          "amount": 60,
+          "resetPeriod": "annual",
+          "categories": [
+            "rideshare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chase-marriott-boundless",
+      "issuer": "Chase",
+      "name": "Marriott Bonvoy Boundless",
+      "network": "Visa",
+      "colorHex": "#2C2C2C",
+      "pointValueCents": 0.7,
+      "rewardUnit": "points",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Marriott Bonvoy Boundless"
+      ],
+      "earnRates": [
+        {
+          "category": "groceries",
+          "multiplier": 3,
+          "note": "First $6,000 a year combined with gas and dining, then 2x"
+        },
+        {
+          "category": "gas",
+          "multiplier": 3
+        },
+        {
+          "category": "dining",
+          "multiplier": 3
+        },
+        {
+          "category": "other",
+          "multiplier": 2
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Marriott",
+            "Ritz-Carlton",
+            "Westin",
+            "Sheraton",
+            "W Hotels",
+            "Courtyard",
+            "Residence Inn",
+            "JW Marriott"
+          ],
+          "multiplier": 6,
+          "note": "Hotels participating in Marriott Bonvoy"
+        }
+      ]
+    },
+    {
+      "id": "chase-world-of-hyatt",
+      "issuer": "Chase",
+      "name": "World of Hyatt",
+      "network": "Visa",
+      "colorHex": "#1E3A5F",
+      "pointValueCents": 1.5,
+      "rewardUnit": "points",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "World of Hyatt Credit Card"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 2
+        },
+        {
+          "category": "transit",
+          "multiplier": 2,
+          "note": "Local transit and commuting"
+        },
+        {
+          "category": "rideshare",
+          "multiplier": 2
+        },
+        {
+          "category": "travel",
+          "multiplier": 2,
+          "note": "Airline tickets bought directly from airlines"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Hyatt"
+          ],
+          "multiplier": 4,
+          "note": "Hyatt hotels"
+        }
+      ]
+    },
+    {
+      "id": "chase-southwest-plus",
+      "issuer": "Chase",
+      "name": "Southwest Rapid Rewards Plus",
+      "network": "Visa",
+      "colorHex": "#304CB2",
+      "pointValueCents": 1.3,
+      "rewardUnit": "points",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Southwest Rapid Rewards Plus"
+      ],
+      "earnRates": [
+        {
+          "category": "gas",
+          "multiplier": 2,
+          "note": "First $5,000 a year combined with grocery stores"
+        },
+        {
+          "category": "groceries",
+          "multiplier": 2
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Southwest",
+            "Southwest Airlines"
+          ],
+          "multiplier": 2
+        }
+      ],
+      "credits": [
+        {
+          "id": "swp-instacart",
+          "description": "Instacart credit (Instacart+ required)",
+          "amount": 10,
+          "resetPeriod": "monthly",
+          "merchants": [
+            "Instacart"
+          ],
+          "setup": {
+            "kind": "linkApp",
+            "app": "Instacart",
+            "url": "https://www.instacart.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chase-ihg-premier",
+      "issuer": "Chase",
+      "name": "IHG One Rewards Premier",
+      "network": "Mastercard",
+      "colorHex": "#1C3F35",
+      "pointValueCents": 0.5,
+      "rewardUnit": "points",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "IHG One Rewards Premier"
+      ],
+      "earnRates": [
+        {
+          "category": "travel",
+          "multiplier": 5,
+          "note": "All travel through 12/31/2026; then 5x only on direct airline tickets and car rentals"
+        },
+        {
+          "category": "dining",
+          "multiplier": 5
+        },
+        {
+          "category": "groceries",
+          "multiplier": 5
+        },
+        {
+          "category": "gas",
+          "multiplier": 5
+        },
+        {
+          "category": "other",
+          "multiplier": 3
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "IHG",
+            "Holiday Inn",
+            "InterContinental",
+            "Kimpton",
+            "Crowne Plaza",
+            "Candlewood"
+          ],
+          "multiplier": 10,
+          "note": "IHG hotels"
+        }
+      ],
+      "credits": [
+        {
+          "id": "ihg-instacart",
+          "description": "Instacart credit",
+          "amount": 10,
+          "resetPeriod": "monthly",
+          "merchants": [
+            "Instacart"
+          ],
+          "setup": {
+            "kind": "linkApp",
+            "app": "Instacart",
+            "url": "https://www.instacart.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amex-gold",
+      "issuer": "American Express",
+      "name": "Gold Card",
+      "network": "Amex",
+      "colorHex": "#B8860B",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "American Express Gold Card",
+        "Amex Gold"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 4,
+          "note": "Restaurants worldwide, up to $50,000 a year"
+        },
+        {
+          "category": "groceries",
+          "multiplier": 4,
+          "note": "U.S. supermarkets, up to $25,000 a year"
+        },
+        {
+          "category": "travel",
+          "multiplier": 3,
+          "note": "Flights booked directly with airlines or Amex Travel"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "credits": [
+        {
+          "id": "gold-dining",
+          "description": "dining credit (enrollment required)",
+          "amount": 10,
+          "resetPeriod": "monthly",
+          "merchants": [
+            "Grubhub",
+            "Seamless",
+            "Buffalo Wild Wings",
+            "Five Guys",
+            "The Cheesecake Factory",
+            "Wonder"
+          ],
+          "setup": {
+            "kind": "enroll"
+          }
+        },
+        {
+          "id": "gold-uber",
+          "description": "Uber Cash",
+          "amount": 10,
+          "resetPeriod": "monthly",
+          "merchants": [
+            "Uber",
+            "Uber Eats"
+          ],
+          "setup": {
+            "kind": "linkApp",
+            "app": "Uber",
+            "url": "https://www.uber.com"
+          }
+        },
+        {
+          "id": "gold-dunkin",
+          "description": "Dunkin' credit (enrollment required)",
+          "amount": 7,
+          "resetPeriod": "monthly",
+          "merchants": [
+            "Dunkin",
+            "Dunkin Donuts"
+          ],
+          "setup": {
+            "kind": "enroll"
+          }
+        },
+        {
+          "id": "gold-resy",
+          "description": "Resy dining credit (enrollment required)",
+          "amount": 50,
+          "resetPeriod": "semiannual",
+          "merchants": [
+            "Resy"
+          ],
+          "setup": {
+            "kind": "enroll"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amex-platinum",
+      "issuer": "American Express",
+      "name": "Platinum Card",
+      "network": "Amex",
+      "colorHex": "#C9CCD1",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Platinum Card",
+        "The Platinum Card from American Express"
+      ],
+      "earnRates": [
+        {
+          "category": "travel",
+          "multiplier": 5,
+          "note": "Flights booked directly with airlines or Amex Travel, up to $500,000 a year"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "credits": [
+        {
+          "id": "plat-uber",
+          "description": "Uber Cash ($35 in December)",
+          "amount": 15,
+          "resetPeriod": "monthly",
+          "merchants": [
+            "Uber",
+            "Uber Eats"
+          ],
+          "setup": {
+            "kind": "linkApp",
+            "app": "Uber",
+            "url": "https://www.uber.com"
+          }
+        },
+        {
+          "id": "plat-resy",
+          "description": "Resy dining credit (enrollment required)",
+          "amount": 100,
+          "resetPeriod": "quarterly",
+          "merchants": [
+            "Resy"
+          ],
+          "setup": {
+            "kind": "enroll"
+          }
+        },
+        {
+          "id": "plat-lululemon",
+          "description": "lululemon credit (enrollment required)",
+          "amount": 75,
+          "resetPeriod": "quarterly",
+          "merchants": [
+            "lululemon"
+          ],
+          "setup": {
+            "kind": "enroll"
+          }
+        },
+        {
+          "id": "plat-clear",
+          "description": "CLEAR+ credit",
+          "amount": 219,
+          "resetPeriod": "annual",
+          "merchants": [
+            "CLEAR"
+          ]
+        },
+        {
+          "id": "plat-hotel",
+          "description": "hotel credit (Fine Hotels + Resorts or The Hotel Collection via Amex Travel)",
+          "amount": 300,
+          "resetPeriod": "semiannual",
+          "merchants": [
+            "Amex Travel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amex-blue-cash-preferred",
+      "issuer": "American Express",
+      "name": "Blue Cash Preferred",
+      "network": "Amex",
+      "colorHex": "#3C8DDE",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Blue Cash Preferred"
+      ],
+      "earnRates": [
+        {
+          "category": "groceries",
+          "multiplier": 6,
+          "note": "U.S. supermarkets, up to $6,000 a year"
+        },
+        {
+          "category": "streaming",
+          "multiplier": 6,
+          "note": "Select U.S. streaming subscriptions"
+        },
+        {
+          "category": "gas",
+          "multiplier": 3,
+          "note": "U.S. gas stations"
+        },
+        {
+          "category": "transit",
+          "multiplier": 3,
+          "note": "Includes parking, tolls, trains and buses"
+        },
+        {
+          "category": "rideshare",
+          "multiplier": 3
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "credits": [
+        {
+          "id": "bcp-disney",
+          "description": "Disney streaming credit",
+          "amount": 10,
+          "resetPeriod": "monthly",
+          "merchants": [
+            "Disney+",
+            "Disney Plus",
+            "Hulu",
+            "ESPN"
+          ],
+          "setup": {
+            "kind": "enroll"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amex-blue-cash-everyday",
+      "issuer": "American Express",
+      "name": "Blue Cash Everyday",
+      "network": "Amex",
+      "colorHex": "#5BA4E6",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Blue Cash Everyday"
+      ],
+      "earnRates": [
+        {
+          "category": "groceries",
+          "multiplier": 3,
+          "note": "U.S. supermarkets, up to $6,000 a year"
+        },
+        {
+          "category": "gas",
+          "multiplier": 3,
+          "note": "U.S. gas stations, up to $6,000 a year"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Amazon",
+            "Walmart.com",
+            "Target.com",
+            "Best Buy",
+            "eBay",
+            "Etsy"
+          ],
+          "multiplier": 3,
+          "note": "U.S. online retail, up to $6,000 a year"
+        }
+      ],
+      "credits": [
+        {
+          "id": "bce-disney",
+          "description": "Disney streaming credit",
+          "amount": 7,
+          "resetPeriod": "monthly",
+          "merchants": [
+            "Disney+",
+            "Disney Plus",
+            "Hulu",
+            "ESPN"
+          ],
+          "setup": {
+            "kind": "enroll"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amex-blue-business-plus",
+      "issuer": "American Express",
+      "name": "Blue Business Plus",
+      "network": "Amex",
+      "colorHex": "#1F5FA8",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Blue Business Plus"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 2,
+          "note": "First $50,000 a year, then 1x"
+        }
+      ]
+    },
+    {
+      "id": "amex-delta-gold",
+      "issuer": "American Express",
+      "name": "Delta SkyMiles Gold",
+      "network": "Amex",
+      "colorHex": "#B08D57",
+      "pointValueCents": 1.1,
+      "rewardUnit": "miles",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Delta SkyMiles Gold",
+        "Delta Gold"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 2
+        },
+        {
+          "category": "groceries",
+          "multiplier": 2,
+          "note": "U.S. supermarkets"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Delta",
+            "Delta Air Lines"
+          ],
+          "multiplier": 2,
+          "note": "Purchases made directly with Delta"
+        }
+      ],
+      "credits": [
+        {
+          "id": "dg-rideshare",
+          "description": "rideshare credit (after first renewal, enrollment required)",
+          "amount": 10,
+          "resetPeriod": "monthly",
+          "categories": [
+            "rideshare"
+          ]
+        },
+        {
+          "id": "dg-stays",
+          "description": "Delta Stays credit",
+          "amount": 100,
+          "resetPeriod": "annual",
+          "merchants": [
+            "Delta Stays"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amex-delta-platinum",
+      "issuer": "American Express",
+      "name": "Delta SkyMiles Platinum",
+      "network": "Amex",
+      "colorHex": "#5E6670",
+      "pointValueCents": 1.1,
+      "rewardUnit": "miles",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Delta SkyMiles Platinum",
+        "Delta Platinum"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 2
+        },
+        {
+          "category": "groceries",
+          "multiplier": 2,
+          "note": "U.S. supermarkets"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Delta",
+            "Delta Air Lines"
+          ],
+          "multiplier": 3,
+          "note": "Purchases made directly with Delta"
+        },
+        {
+          "merchants": [
+            "Marriott",
+            "Hilton",
+            "Hyatt",
+            "IHG",
+            "Holiday Inn",
+            "Westin",
+            "Sheraton"
+          ],
+          "multiplier": 3,
+          "note": "Purchases made directly with hotels"
+        }
+      ]
+    },
+    {
+      "id": "amex-hilton-honors",
+      "issuer": "American Express",
+      "name": "Hilton Honors",
+      "network": "Amex",
+      "colorHex": "#1F4E8C",
+      "pointValueCents": 0.5,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Hilton Honors American Express Card"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 5,
+          "note": "U.S. restaurants"
+        },
+        {
+          "category": "groceries",
+          "multiplier": 5,
+          "note": "U.S. supermarkets"
+        },
+        {
+          "category": "gas",
+          "multiplier": 5,
+          "note": "U.S. gas stations"
+        },
+        {
+          "category": "other",
+          "multiplier": 3
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Hilton",
+            "Hampton Inn",
+            "DoubleTree",
+            "Embassy Suites",
+            "Conrad",
+            "Waldorf Astoria",
+            "Homewood Suites"
+          ],
+          "multiplier": 7
+        }
+      ]
+    },
+    {
+      "id": "amex-hilton-surpass",
+      "issuer": "American Express",
+      "name": "Hilton Honors Surpass",
+      "network": "Amex",
+      "colorHex": "#2A3E5C",
+      "pointValueCents": 0.5,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Hilton Honors Surpass"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 6,
+          "note": "U.S. restaurants"
+        },
+        {
+          "category": "groceries",
+          "multiplier": 6,
+          "note": "U.S. supermarkets"
+        },
+        {
+          "category": "gas",
+          "multiplier": 6,
+          "note": "U.S. gas stations"
+        },
+        {
+          "category": "other",
+          "multiplier": 3
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Hilton",
+            "Hampton Inn",
+            "DoubleTree",
+            "Embassy Suites",
+            "Conrad",
+            "Waldorf Astoria",
+            "Homewood Suites"
+          ],
+          "multiplier": 12
+        },
+        {
+          "merchants": [
+            "Amazon",
+            "Walmart.com",
+            "Target.com",
+            "Best Buy",
+            "eBay",
+            "Etsy"
+          ],
+          "multiplier": 4,
+          "note": "U.S. online retail"
+        }
+      ],
+      "credits": [
+        {
+          "id": "surpass-hilton",
+          "description": "Hilton credit",
+          "amount": 50,
+          "resetPeriod": "quarterly",
+          "merchants": [
+            "Hilton",
+            "Hampton Inn",
+            "DoubleTree",
+            "Embassy Suites",
+            "Conrad",
+            "Waldorf Astoria",
+            "Homewood Suites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amex-marriott-brilliant",
+      "issuer": "American Express",
+      "name": "Marriott Bonvoy Brilliant",
+      "network": "Amex",
+      "colorHex": "#3A3A3C",
+      "pointValueCents": 0.7,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Marriott Bonvoy Brilliant"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 3,
+          "note": "Restaurants worldwide"
+        },
+        {
+          "category": "travel",
+          "multiplier": 3,
+          "note": "Flights booked directly with airlines"
+        },
+        {
+          "category": "other",
+          "multiplier": 2
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Marriott",
+            "Ritz-Carlton",
+            "Westin",
+            "Sheraton",
+            "W Hotels",
+            "Courtyard",
+            "Residence Inn",
+            "JW Marriott"
+          ],
+          "multiplier": 6
+        }
+      ],
+      "credits": [
+        {
+          "id": "brilliant-dining",
+          "description": "dining credit",
+          "amount": 25,
+          "resetPeriod": "monthly",
+          "categories": [
+            "dining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capital-one-savor",
+      "issuer": "Capital One",
+      "name": "Savor",
+      "network": "Mastercard",
+      "colorHex": "#8C1D18",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.capitalone.com/credit-cards/savor/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Capital One Savor",
+        "SavorOne"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 3
+        },
+        {
+          "category": "entertainment",
+          "multiplier": 3
+        },
+        {
+          "category": "streaming",
+          "multiplier": 3,
+          "note": "Popular streaming services"
+        },
+        {
+          "category": "groceries",
+          "multiplier": 3,
+          "note": "Excludes superstores like Walmart and Target"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ]
+    },
+    {
+      "id": "capital-one-venture-x",
+      "issuer": "Capital One",
+      "name": "Venture X",
+      "network": "Visa",
+      "colorHex": "#1B2430",
+      "pointValueCents": 1.0,
+      "rewardUnit": "miles",
+      "sourceURL": "https://www.capitalone.com/credit-cards/venture-x/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Venture X",
+        "Capital One Venture X Rewards"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 2
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Capital One Travel"
+          ],
+          "multiplier": 10,
+          "note": "Hotels and rental cars; 5x on flights and vacation rentals"
+        }
+      ]
+    },
+    {
+      "id": "capital-one-venture",
+      "issuer": "Capital One",
+      "name": "Venture",
+      "network": "Visa",
+      "colorHex": "#0E4D6E",
+      "pointValueCents": 1.0,
+      "rewardUnit": "miles",
+      "sourceURL": "https://www.capitalone.com/credit-cards/venture/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Capital One Venture Rewards"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 2
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Capital One Travel"
+          ],
+          "multiplier": 5,
+          "note": "Hotels, vacation rentals and rental cars"
+        }
+      ]
+    },
+    {
+      "id": "capital-one-ventureone",
+      "issuer": "Capital One",
+      "name": "VentureOne",
+      "network": "Visa",
+      "colorHex": "#3B6E8F",
+      "pointValueCents": 1.0,
+      "rewardUnit": "miles",
+      "sourceURL": "https://www.capitalone.com/credit-cards/ventureone/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Capital One VentureOne Rewards"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 1.25
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Capital One Travel"
+          ],
+          "multiplier": 5,
+          "note": "Hotels, vacation rentals and rental cars"
+        }
+      ]
+    },
+    {
+      "id": "capital-one-quicksilver",
+      "issuer": "Capital One",
+      "name": "Quicksilver",
+      "network": "Mastercard",
+      "colorHex": "#8E9AA6",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.capitalone.com/credit-cards/quicksilver/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Quicksilver",
+        "Capital One Quicksilver Cash Rewards"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 1.5
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Capital One Travel"
+          ],
+          "multiplier": 5,
+          "note": "Hotels, vacation rentals and rental cars"
+        }
+      ]
+    },
+    {
+      "id": "discover-it-cash-back",
+      "issuer": "Discover",
+      "name": "it Cash Back",
+      "network": "Discover",
+      "colorHex": "#E86A10",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Discover it",
+        "Discover it Cash Back"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "rotating": [
+        {
+          "id": "dit-2026-q4",
+          "categories": [
+            "dining",
+            "entertainment"
+          ],
+          "multiplier": 5,
+          "start": "2026-10-01",
+          "end": "2026-12-31",
+          "activationRequired": true,
+          "capAmount": 1500,
+          "verified": true,
+          "note": "Restaurants, entertainment and utilities"
+        }
+      ]
+    },
+    {
+      "id": "discover-it-miles",
+      "issuer": "Discover",
+      "name": "it Miles",
+      "network": "Discover",
+      "colorHex": "#5B6B7A",
+      "pointValueCents": 1.0,
+      "rewardUnit": "miles",
+      "sourceURL": "https://www.discover.com/credit-cards/travel/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Discover it Miles"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 1.5
+        }
+      ]
+    },
+    {
+      "id": "citi-double-cash",
+      "issuer": "Citi",
+      "name": "Double Cash",
+      "network": "Mastercard",
+      "colorHex": "#0A6E8A",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Citi Double Cash"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 2,
+          "note": "1% when you buy plus 1% when you pay"
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Citi Travel"
+          ],
+          "multiplier": 5,
+          "note": "Hotels, car rentals and attractions"
+        }
+      ]
+    },
+    {
+      "id": "costco-anywhere-visa",
+      "issuer": "Citi",
+      "name": "Costco Anywhere Visa",
+      "network": "Visa",
+      "colorHex": "#005DAA",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Costco Anywhere Visa",
+        "Costco Anywhere Visa by Citi"
+      ],
+      "earnRates": [
+        {
+          "category": "gas",
+          "multiplier": 4,
+          "note": "Gas and EV charging; 5% at Costco gas. $7,000 a year combined, then 1%"
+        },
+        {
+          "category": "dining",
+          "multiplier": 3
+        },
+        {
+          "category": "travel",
+          "multiplier": 3
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Costco",
+            "Costco Wholesale",
+            "Costco.com"
+          ],
+          "multiplier": 2,
+          "note": "Costco and Costco.com"
+        },
+        {
+          "merchants": [
+            "Costco Gas",
+            "Costco Gasoline"
+          ],
+          "multiplier": 5,
+          "note": "Gas at Costco"
+        }
+      ]
+    },
+    {
+      "id": "citi-strata-premier",
+      "issuer": "Citi",
+      "name": "Strata Premier",
+      "network": "Mastercard",
+      "colorHex": "#14365C",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Citi Strata Premier",
+        "Citi Premier"
+      ],
+      "earnRates": [
+        {
+          "category": "travel",
+          "multiplier": 3,
+          "note": "Air travel and hotels; 10x on hotels, car rentals and attractions via Citi Travel"
+        },
+        {
+          "category": "dining",
+          "multiplier": 3
+        },
+        {
+          "category": "groceries",
+          "multiplier": 3,
+          "note": "Supermarkets"
+        },
+        {
+          "category": "gas",
+          "multiplier": 3,
+          "note": "Gas and EV charging"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "credits": [
+        {
+          "id": "strata-hotel",
+          "description": "hotel benefit ($100 off one stay of $500+ via Citi Travel)",
+          "amount": 100,
+          "resetPeriod": "annual",
+          "merchants": [
+            "Citi Travel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citi-strata",
+      "issuer": "Citi",
+      "name": "Strata",
+      "network": "Mastercard",
+      "colorHex": "#2D5F8A",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Citi Strata"
+      ],
+      "earnRates": [
+        {
+          "category": "groceries",
+          "multiplier": 3,
+          "note": "Supermarkets"
+        },
+        {
+          "category": "gas",
+          "multiplier": 3,
+          "note": "Gas and EV charging"
+        },
+        {
+          "category": "transit",
+          "multiplier": 3,
+          "note": "Select transit"
+        },
+        {
+          "category": "streaming",
+          "multiplier": 3,
+          "note": "Default self-select category; you can pick another"
+        },
+        {
+          "category": "dining",
+          "multiplier": 2
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ]
+    },
+    {
+      "id": "citi-aadvantage-platinum",
+      "issuer": "Citi",
+      "name": "AAdvantage Platinum Select",
+      "network": "Mastercard",
+      "colorHex": "#7F8C99",
+      "pointValueCents": 1.3,
+      "rewardUnit": "miles",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-elite-credit-card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Citi AAdvantage Platinum Select"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 2,
+          "note": "Including takeout"
+        },
+        {
+          "category": "gas",
+          "multiplier": 2
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "American Airlines"
+          ],
+          "multiplier": 2
+        }
+      ]
+    },
+    {
+      "id": "boa-customized-cash",
+      "issuer": "Bank of America",
+      "name": "Customized Cash Rewards",
+      "network": "Visa",
+      "colorHex": "#C8102E",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Bank of America Customized Cash Rewards"
+      ],
+      "earnRates": [
+        {
+          "category": "gas",
+          "multiplier": 3,
+          "note": "Your choice category (gas shown; 6% in year one). $2,500 a quarter combined with grocery"
+        },
+        {
+          "category": "groceries",
+          "multiplier": 2,
+          "note": "Grocery stores and wholesale clubs"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ]
+    },
+    {
+      "id": "boa-unlimited-cash",
+      "issuer": "Bank of America",
+      "name": "Unlimited Cash Rewards",
+      "network": "Visa",
+      "colorHex": "#012169",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Bank of America Unlimited Cash Rewards"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 1.5
+        }
+      ]
+    },
+    {
+      "id": "boa-premium-rewards",
+      "issuer": "Bank of America",
+      "name": "Premium Rewards",
+      "network": "Visa",
+      "colorHex": "#2A2F36",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Bank of America Premium Rewards"
+      ],
+      "earnRates": [
+        {
+          "category": "travel",
+          "multiplier": 2
+        },
+        {
+          "category": "dining",
+          "multiplier": 2
+        },
+        {
+          "category": "other",
+          "multiplier": 1.5
+        }
+      ]
+    },
+    {
+      "id": "boa-travel-rewards",
+      "issuer": "Bank of America",
+      "name": "Travel Rewards",
+      "network": "Visa",
+      "colorHex": "#5A7FB0",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Bank of America Travel Rewards"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wells-fargo-autograph",
+      "issuer": "Wells Fargo",
+      "name": "Autograph",
+      "network": "Visa",
+      "colorHex": "#C41E3A",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Wells Fargo Autograph"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 3
+        },
+        {
+          "category": "travel",
+          "multiplier": 3
+        },
+        {
+          "category": "gas",
+          "multiplier": 3,
+          "note": "Gas and EV charging"
+        },
+        {
+          "category": "transit",
+          "multiplier": 3
+        },
+        {
+          "category": "rideshare",
+          "multiplier": 3
+        },
+        {
+          "category": "streaming",
+          "multiplier": 3,
+          "note": "Popular streaming services"
+        },
+        {
+          "category": "phone",
+          "multiplier": 3,
+          "note": "Phone plans"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ]
+    },
+    {
+      "id": "wells-fargo-active-cash",
+      "issuer": "Wells Fargo",
+      "name": "Active Cash",
+      "network": "Visa",
+      "colorHex": "#B31B1B",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Wells Fargo Active Cash"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 2
+        }
+      ]
+    },
+    {
+      "id": "usbank-altitude-go",
+      "issuer": "U.S. Bank",
+      "name": "Altitude Go",
+      "network": "Visa",
+      "colorHex": "#0C2074",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "U.S. Bank Altitude Go"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 4,
+          "note": "First $2,000 each quarter"
+        },
+        {
+          "category": "groceries",
+          "multiplier": 2,
+          "note": "Not discount stores, supercenters or wholesale clubs"
+        },
+        {
+          "category": "gas",
+          "multiplier": 2,
+          "note": "Gas and EV charging"
+        },
+        {
+          "category": "streaming",
+          "multiplier": 2
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ]
+    },
+    {
+      "id": "usbank-altitude-connect",
+      "issuer": "U.S. Bank",
+      "name": "Altitude Connect",
+      "network": "Visa",
+      "colorHex": "#1E3D7B",
+      "pointValueCents": 1.0,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "U.S. Bank Altitude Connect"
+      ],
+      "earnRates": [
+        {
+          "category": "travel",
+          "multiplier": 4,
+          "note": "5x on prepaid hotels and car rentals in the Travel Center"
+        },
+        {
+          "category": "gas",
+          "multiplier": 4,
+          "note": "Gas and EV charging, first $1,000 each quarter"
+        },
+        {
+          "category": "dining",
+          "multiplier": 2
+        },
+        {
+          "category": "streaming",
+          "multiplier": 2
+        },
+        {
+          "category": "groceries",
+          "multiplier": 2,
+          "note": "Not supercenters or wholesale clubs"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ]
+    },
+    {
+      "id": "apple-card",
+      "issuer": "Apple",
+      "name": "Apple Card",
+      "network": "Mastercard",
+      "colorHex": "#E5E5EA",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% Daily Cash",
+      "sourceURL": "https://www.apple.com/apple-card/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Apple Card"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 2,
+          "note": "With Apple Pay (1% with the physical card)"
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Apple",
+            "Ace Hardware",
+            "Booking.com",
+            "ChargePoint",
+            "Duane Reade",
+            "Exxon",
+            "Mobil",
+            "ExxonMobil",
+            "Hertz",
+            "Nike",
+            "Uber",
+            "Uber Eats",
+            "Walgreens"
+          ],
+          "multiplier": 3,
+          "note": "With Apple Pay at select merchants"
+        }
+      ]
+    },
+    {
+      "id": "bilt-mastercard",
+      "issuer": "Bilt",
+      "name": "Bilt Blue",
+      "network": "Mastercard",
+      "colorHex": "#1A1A1A",
+      "pointValueCents": 1.25,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.bilt.com/card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Bilt Mastercard",
+        "Bilt Blue",
+        "Bilt World Elite Mastercard"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 1,
+          "note": "Up to 1.25x on rent and mortgage; up to 4x at Bilt partner restaurants"
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 3
+        }
+      ]
+    },
+    {
+      "id": "bilt-obsidian",
+      "issuer": "Bilt",
+      "name": "Bilt Obsidian",
+      "network": "Mastercard",
+      "colorHex": "#2B2B30",
+      "pointValueCents": 1.25,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.bilt.com/card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Bilt Obsidian"
+      ],
+      "earnRates": [
+        {
+          "category": "dining",
+          "multiplier": 3,
+          "note": "Or grocery instead (up to $25,000 a year); up to 6x at Bilt partner restaurants"
+        },
+        {
+          "category": "travel",
+          "multiplier": 2,
+          "note": "4x hotels and 3x flights on the Bilt Travel Portal"
+        },
+        {
+          "category": "other",
+          "multiplier": 1
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 3
+        }
+      ]
+    },
+    {
+      "id": "bilt-palladium",
+      "issuer": "Bilt",
+      "name": "Bilt Palladium",
+      "network": "Mastercard",
+      "colorHex": "#8A8D91",
+      "pointValueCents": 1.25,
+      "rewardUnit": "points",
+      "sourceURL": "https://www.bilt.com/card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Bilt Palladium"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 2,
+          "note": "Up to 5x at Bilt partner restaurants; 4x hotels and 3x flights on the Bilt Travel Portal"
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Lyft"
+          ],
+          "multiplier": 4
+        }
+      ]
+    },
+    {
+      "id": "target-circle-card",
+      "issuer": "Target",
+      "name": "Target Circle Card",
+      "network": "Mastercard",
+      "colorHex": "#CC0000",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% off",
+      "sourceURL": "https://www.target.com/circlecard",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Target Circle Card",
+        "Target RedCard"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 0,
+          "note": "Only for Target purchases"
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "Target"
+          ],
+          "multiplier": 5,
+          "note": "5% off at Target and Target.com"
+        }
+      ]
+    },
+    {
+      "id": "paypal-cashback-mastercard",
+      "issuer": "PayPal",
+      "name": "Cashback Mastercard",
+      "network": "Mastercard",
+      "colorHex": "#003087",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "PayPal Cashback Mastercard"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 1.5
+        }
+      ],
+      "merchantRates": [
+        {
+          "merchants": [
+            "PayPal"
+          ],
+          "multiplier": 3,
+          "note": "When you check out with PayPal"
+        }
+      ]
+    },
+    {
+      "id": "robinhood-gold-card",
+      "issuer": "Robinhood",
+      "name": "Gold Card",
+      "network": "Visa",
+      "colorHex": "#8A6E2F",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://robinhood.com/creditcard/",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Robinhood Gold Card"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 3,
+          "note": "Requires Robinhood Gold; cash back goes to a Robinhood account"
+        }
+      ]
+    },
+    {
+      "id": "fidelity-rewards-visa",
+      "issuer": "Fidelity",
+      "name": "Rewards Visa Signature",
+      "network": "Visa",
+      "colorHex": "#3C7A3A",
+      "pointValueCents": 1.0,
+      "rewardUnit": "% cash back",
+      "sourceURL": "https://www.fidelity.com/spend-save/visa-signature-card",
+      "lastVerified": "2026-11-27",
+      "aliases": [
+        "Fidelity Rewards Visa Signature"
+      ],
+      "earnRates": [
+        {
+          "category": "other",
+          "multiplier": 2,
+          "note": "When deposited into a Fidelity account"
+        }
+      ]
+    }
+  ]
+}
